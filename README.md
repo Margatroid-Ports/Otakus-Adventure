@@ -127,4 +127,4 @@ If you need to reinstall the port, simply run `./install.sh` again. The script w
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License see the [LICENSE](LICENSE) file for details.
