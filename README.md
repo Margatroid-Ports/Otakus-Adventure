@@ -61,7 +61,7 @@ Note: If you cloned or downloaded this repository directly, place the repository
 
 If you're skipping the installer script, Download the [Unity 2017.4.40f1 Editor](https://download.unity3d.com/download_unity/6e14067f8a9a/LinuxEditorInstaller/Unity-2017.4.40f1.tar.xz) and [Steamworks.NET 20.1.0](https://github.com/rlabrecque/Steamworks.NET/releases/download/20.1.0/Steamworks.NET-Standalone_20.1.0.zip)
 
-Inside the Unity Editor .xz file, get the files from `/Data/PlaybackEngines/linuxstandalonesupport/Variations/linux64_withgfx_nondevelopment/` and leave them in a separate folder (Example: 2017Player).
+Inside the Unity Editor .xz file, get the files from `/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/Variations/linux64_withgfx_nondevelopment_mono/` and leave them in a separate folder (Example: 2017Player).
 
 Inside the Steamworks.NET 20.1.0 .zip file, go to `/OSX-Linux-x64/` and drop "libsteam_api.so" inside `[your 2017.4.40f1 player folder]/Plugins/x86_64/`
 
